@@ -1,5 +1,5 @@
 <script lang="ts">
-    import RegisteredUserController from '@/actions/App/Http/Controllers/Auth/RegisteredUserController';
+    import RegisteredUserController from '@/actions/Laravel/Fortify/Http/Controllers/RegisteredUserController';
     import InputError from '@/components/InputError.svelte';
     import TextLink from '@/components/TextLink.svelte';
     import { Button } from '@/components/ui/button';

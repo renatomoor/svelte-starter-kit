@@ -7,7 +7,7 @@
     import { Label } from '@/components/ui/label';
     import AppLayout from '@/layouts/AppLayout.svelte';
     import SettingsLayout from '@/layouts/settings/Layout.svelte';
-    import { edit } from '@/routes/password';
+    import { edit } from '@/routes/settings/password';
     import { type BreadcrumbItem } from '@/types';
     import { Form } from '@inertiajs/svelte';
     import { fade } from 'svelte/transition';

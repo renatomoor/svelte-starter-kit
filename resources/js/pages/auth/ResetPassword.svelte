@@ -1,5 +1,5 @@
 <script lang="ts">
-    import NewPasswordController from '@/actions/App/Http/Controllers/Auth/NewPasswordController';
+    import NewPasswordController from '@/actions/Laravel/Fortify/Http/Controllers/NewPasswordController';
     import InputError from '@/components/InputError.svelte';
     import { Button } from '@/components/ui/button';
     import { Input } from '@/components/ui/input';
